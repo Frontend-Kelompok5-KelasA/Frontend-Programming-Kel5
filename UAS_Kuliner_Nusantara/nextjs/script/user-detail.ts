@@ -36,6 +36,7 @@ export async function onLoad() {
 
         const tombolEdit = document.createElement("button");
         tombolEdit.type = "button";
+        tombolEdit.className = "btn-hapus-dan-edit";
         tombolEdit.textContent = "Edit";
         tombolEdit.addEventListener("click", () => {
           window.location.href = `/admin/user/edit/${encodeURIComponent(String(user.userId))}`;
@@ -47,6 +48,7 @@ export async function onLoad() {
 
         const tombolHapus = document.createElement("button");
         tombolHapus.type = "button";
+        tombolHapus.className = "btn-hapus-dan-edit";
         tombolHapus.textContent = "Hapus";
         tombolHapus.addEventListener("click", async () => {
           const berhasil = await hapusData(

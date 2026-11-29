@@ -52,6 +52,7 @@ export async function onLoad() {
 
         const tombolHapus = document.createElement("button");
         tombolHapus.type = "button";
+        tombolHapus.className = "btn-hapus-dan-edit";
         tombolHapus.textContent = "Hapus";
         tombolHapus.addEventListener("click", async () => {
           const berhasil = await hapusData(
