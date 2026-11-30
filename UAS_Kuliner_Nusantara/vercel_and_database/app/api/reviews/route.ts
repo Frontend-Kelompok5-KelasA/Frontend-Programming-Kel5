@@ -77,7 +77,7 @@ export async function GET(req: Request) {
       .returnsRow({
         user_id: "pg/numeric@1",
         review_id: "pg/numeric@1",
-        rating: "pg/numeric@1",
+        rating: "pg/int4@1",
         comment: "pg/text@1",
         created_at: "pg/text@1",
         username: "pg/text@1",

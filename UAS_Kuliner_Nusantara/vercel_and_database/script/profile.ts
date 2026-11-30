@@ -101,7 +101,9 @@ export async function checkProfile() {
     }
 
     const avg = reviews.length
-      ? (reviews.reduce((a, r) => a + r.rating, 0) / reviews.length).toFixed(2)
+      ? (
+          reviews.reduce((a, r) => a + Number(r.rating), 0) / reviews.length
+        ).toFixed(2)
       : "-";
     summary.textContent = `${reviews.length} review${reviews.length === 1 ? "" : "s"} · average rating ${avg}`;
 

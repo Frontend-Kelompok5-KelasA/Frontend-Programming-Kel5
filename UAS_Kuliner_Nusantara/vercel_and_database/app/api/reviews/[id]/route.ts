@@ -35,7 +35,7 @@ export async function GET(
     `
       .returnsRow({
         review_id: "pg/numeric@1",
-        rating: "pg/numeric@1",
+        rating: "pg/int4@1",
         comment: "pg/text@1",
         created_at: "pg/text@1",
         restaurant_id: "pg/text@1",
