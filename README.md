@@ -18,7 +18,7 @@ Terdiri dari 3 file, yaitu untuk yang hanya Next JS, Next JS + SQLite, Vercel + 
 3. Jangan lupa tambahkan .env pada direktori file sebelum run websitenya agar database dapat dibaca (khusus untuk UAS)
 
 Contoh .env:
-/`/`/`bash
+```bash
 # Connection string for PostgreSQL.
 # Requires PostgreSQL >= 15.
 
@@ -26,4 +26,4 @@ DATABASE_URL="postgres://5654c172128026dc756f86008825a7c87cfc340ec5da593595824ee
 
 BLOB_STORE_ID="store_O9g5kaxBBSJdJt4v"
 BLOB_READ_WRITE_TOKEN="vercel_blob_rw_O9g5kaxBBSJdJt4v_m0pivk3MAySY8SnHGJSzZquuH1Qr2s"
-/`/`/`
+```
