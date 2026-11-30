@@ -89,7 +89,7 @@ export async function joinReviews() {
       const u = users.find((x) => x.userId === rv.userId);
       const rs = restos.find((x) => x.id === rv.restaurantId);
       return {
-        review_id: rv.reviewId, rating: rv.rating, comment: rv.comment,
+        review_id: rv.reviewId, rating: Number(rv.rating), comment: rv.comment,
         created_at: rv.createdAt,
         username: u?.username ?? null, email: u?.email ?? null,
         user_id: rv.userId,
